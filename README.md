@@ -1,35 +1,57 @@
-# Thailand Program Website – Version 3
+# Thailand Program 2026 – Full Folder Version
 
-This is a multi-page bilingual static website framework for `www.thailandprogram.org`, styled to feel closer to the current Goshen program site in overall tone: formal, quiet, traditional, and easy to navigate.
+This is a static bilingual website framework for the Bangkok Master's Satsang program.
 
-## Files to edit first
+## Files
+- `index.html` = Home page
+- `program.html`, `general.html`, etc. = inner pages
+- `styles.css` = shared styling
+- `content.js` = almost all editable text in English and Thai
+- `app.js` = shared rendering + language switching
+- `assets/logo-placeholder.svg` = replace with your real logo
+- `CNAME` = custom domain for GitHub Pages
 
-- `content.js` — all editable English and Thai text
-- `styles.css` — colors, spacing, typography
-- `app.js` — header, footer, language switch, and page rendering
+## Quick edit workflow
+1. Replace the text inside `content.js`
+2. Replace `assets/logo-placeholder.svg` with your actual logo file
+3. If you change the logo filename, update the `<img src>` inside each HTML file
+4. Upload the whole folder to GitHub
 
-## Best hosting options
+## Run locally like a developer
+### Option A: VS Code + Live Server
+1. Open this folder in VS Code
+2. Install the **Live Server** extension
+3. Right-click `index.html`
+4. Choose **Open with Live Server**
 
-### 1) GitHub Pages
-Best if you want simple free hosting for a static site.
+### Option B: Python server
+Open terminal in this folder and run:
 
-### 2) Cloudflare Pages
-Also free and very good if your DNS is already managed in Cloudflare.
+```bash
+python -m http.server 8000
+```
 
-### 3) Netlify
-Useful if you later want forms, redirects, or easier preview deploys.
+Then open:
 
-## GitHub Pages quick steps
+```bash
+http://localhost:8000
+```
 
-1. Create a new GitHub repository.
-2. Upload all files from this folder to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Publish from the main branch.
-5. Set the custom domain to `www.thailandprogram.org`.
-6. Update your DNS records with your domain registrar.
+If your computer uses `python3`, run:
 
-## Notes
+```bash
+python3 -m http.server 8000
+```
 
-- Language switching is currently English / Thai.
-- The site is static, so hosting can stay free.
-- Replace all placeholder text with officially approved Thailand program wording before launch.
+## Deploy to GitHub Pages
+1. Create a GitHub repository
+2. Upload all files from this folder
+3. Go to **Settings > Pages**
+4. Deploy from the main branch
+5. Keep the `CNAME` file if your custom domain is `www.thailandprogram.org`
+6. Point your DNS records to GitHub Pages
+
+## Hosting options
+- GitHub Pages = simplest for this site
+- Cloudflare Pages = great if your DNS is in Cloudflare
+- Netlify = good if you want previews and future forms

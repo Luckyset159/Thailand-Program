@@ -1,275 +1,326 @@
 window.SITE_CONTENT = {
-  settings: {
+  en: {
     siteName: "Thailand Program 2026",
-    brandInitials: "TP",
-    headerNote: { en: "Bangkok • April 2026", th: "กรุงเทพฯ • เมษายน 2026" },
-    domain: "www.thailandprogram.org",
-    defaultLanguage: "en",
-    languages: ["en", "th"],
-    logoText: {
-      en: "Thailand Program 2026",
-      th: "งานสัทสังของท่านอาจารย์ ประเทศไทย 2026"
-    }
-  },
-  navigation: [
-    { slug: "index", file: "index.html", labelKey: "navHome" },
-    { slug: "satsang-program", file: "satsang-program.html", labelKey: "navSatsangProgram" },
-    { slug: "general-information", file: "general-information.html", labelKey: "navGeneralInformation" },
-    { slug: "question-answer-procedures", file: "question-answer-procedures.html", labelKey: "navQnA" },
-    { slug: "important-updates", file: "important-updates.html", labelKey: "navUpdates" },
-    { slug: "family-area", file: "family-area.html", labelKey: "navFamilyArea" },
-    { slug: "special-needs", file: "special-needs.html", labelKey: "navSpecialNeeds" },
-    { slug: "travel-transportation", file: "travel-transportation.html", labelKey: "navTravel" },
-    { slug: "parking", file: "parking.html", labelKey: "navParking" },
-    { slug: "hotel-shuttles", file: "hotel-shuttles.html", labelKey: "navHotelShuttles" },
-    { slug: "charter-buses", file: "charter-buses.html", labelKey: "navCharterBuses" },
-    { slug: "accommodation-guide", file: "accommodation-guide.html", labelKey: "navAccommodation" },
-    { slug: "dining-guide", file: "dining-guide.html", labelKey: "navDining" },
-    { slug: "contact-information", file: "contact-information.html", labelKey: "navContact" }
-  ],
-  translations: {
-    en: {
-      navHome: "Home",
-      navSatsangProgram: "Satsang Program",
-      navGeneralInformation: "General Information",
-      navQnA: "Question and Answer Procedures",
-      navUpdates: "Important Updates",
-      navFamilyArea: "Family Area",
-      navSpecialNeeds: "Special Needs & Deaf Services",
-      navTravel: "Travel & Transportation",
-      navParking: "Parking",
-      navHotelShuttles: "Hotel Shuttles",
-      navCharterBuses: "Charter Buses",
-      navAccommodation: "Accommodation Guide",
-      navDining: "Dining Guide",
-      navContact: "Contact Information",
-      changeLanguage: "Language",
-      english: "English",
-      thai: "ไทย",
-      heroEyebrow: "Official information website",
-      subpageEyebrow: "Program information",
-      heroTitle: "Master's Satsang Program – Bangkok, Thailand",
-      heroIntro: "A polished bilingual website framework for the Thailand program, structured to feel familiar to visitors who have used the Goshen program website. Replace the placeholder venue, travel, accommodation, and contact details once the final local information is approved.",
-      dateLabel: "Dates",
-      timeLabel: "Time",
-      venueLabel: "Venue",
-      programDate: "April 2026",
-      programTime: "10:00 am",
-      venueName: "Bangkok, Thailand",
-      viewProgram: "View Program",
-      importantUpdates: "Important Updates",
-      officialWebsite: "Official website",
-      quickInfo: "Quick information",
-      heroAsideTitle: "Program notes",
-      gatesOpen: "Gates open",
-      gatesOpenValue: "6:30 am",
-      seatedBy: "Please be seated by",
-      seatedByValue: "45 minutes before satsang starts",
-      languageSupport: "Language support",
-      languageSupportValue: "English and Thai",
-      parkingSummary: "Parking",
-      parkingSummaryValue: "To be announced",
-      homePanelNote: "This version is designed so you can update wording in one content file and later swap in the real logo, images, maps, and approved program details without rebuilding the site.",
-      welcomeHeading: "Welcome",
-      welcomeBody: "This is the official framework for the Master's Satsang Program website for Bangkok, Thailand. The layout follows the same overall section structure as the Goshen program website so visitors can easily find information in a familiar format.",
-      welcomeBody2: "Use this site to publish final schedules, travel instructions, accommodation guidance, family area details, special needs information, and any important notices for sevadars and sangat.",
-      invitedAreaHeading: "Invited area",
-      invitedAreaBody: "Replace this section with the final invited area wording for Thailand. You can also mention additional related program locations here if needed.",
-      invitedAreaNote: "Tip: keep this wording exactly aligned with the official approved text before going live.",
-      exploreSite: "Explore the website",
-      exploreSiteText: "All major sections are already prepared. Click into any page and replace the sample content with the Thailand program details.",
-      footerNote: "This website template is prepared for the Thailand Program domain and can be deployed as a static site.",
-      copyright: "© 2026 Thailand Program",
-      editNoticeTitle: "Editing note",
-      editNoticeBody: "All text on this site can be updated in content.js. Logos, colors, header notes, and page details can be updated later without rebuilding the whole website."
+    siteSubtitle: "Master's Satsang Program • Bangkok • April 2026",
+    official: "Official Information Website",
+    menuTitle: "Program Menu",
+    menuSub: "Framework based on the Goshen program site's information structure.",
+    footerTitle: "Thailand Program 2026",
+    footerLine1: "Replace this footer with your official organization name, address, phone numbers, and copyright.",
+    footerLine2: "Static site ready for GitHub Pages, Cloudflare Pages, or Netlify.",
+    hero: {
+      title: "Master's Satsang Program in Bangkok",
+      text: "This Version 4 production folder uses a Goshen-inspired visual style, bilingual English/Thai support, and a multi-page static structure that is easy to edit and deploy.",
+      seal: "Thailand Program\nBangkok\nApril 2026",
+      meta: [
+        ["Venue", "Update with your Bangkok satsang venue and full address."],
+        ["Dates", "Insert your final April 2026 dates and timings here."],
+        ["Language", "English and Thai language switching is built in."],
+        ["Status", "Ready for logos, maps, accommodation lists, transport details, and official notices."]
+      ]
     },
-    th: {
-      navHome: "หน้าหลัก",
-      navSatsangProgram: "กำหนดการสัทสัง",
-      navGeneralInformation: "ข้อมูลทั่วไป",
-      navQnA: "ขั้นตอนถามตอบ",
-      navUpdates: "ประกาศสำคัญ",
-      navFamilyArea: "พื้นที่สำหรับครอบครัว",
-      navSpecialNeeds: "ผู้มีความต้องการพิเศษและบริการสำหรับผู้บกพร่องทางการได้ยิน",
-      navTravel: "การเดินทางและการขนส่ง",
-      navParking: "ที่จอดรถ",
-      navHotelShuttles: "รถรับส่งโรงแรม",
-      navCharterBuses: "รถบัสเช่าเหมาลำ",
-      navAccommodation: "คู่มือที่พัก",
-      navDining: "คู่มือร้านอาหาร",
-      navContact: "ข้อมูลติดต่อ",
-      changeLanguage: "ภาษา",
-      english: "English",
-      thai: "ไทย",
-      heroEyebrow: "เว็บไซต์ข้อมูลอย่างเป็นทางการ",
-      heroTitle: "งานสัทสังของท่านอาจารย์ – กรุงเทพฯ ประเทศไทย",
-      heroIntro: "โครงสร้างเว็บไซต์สองภาษาที่ออกแบบให้ดูเรียบร้อยและคุ้นเคยสำหรับผู้เข้าชมที่เคยใช้เว็บไซต์ Goshen โดยเตรียมไว้สำหรับงานประเทศไทยในเดือนเมษายน 2026 คุณสามารถเปลี่ยนสถานที่ รายละเอียดการเดินทาง ที่พัก และข้อมูลติดต่อได้เมื่อข้อมูลจริงได้รับการอนุมัติแล้ว",
-      dateLabel: "วันที่",
-      timeLabel: "เวลา",
-      venueLabel: "สถานที่",
-      programDate: "เมษายน 2026",
-      programTime: "10:00 น.",
-      venueName: "กรุงเทพฯ ประเทศไทย",
-      viewProgram: "ดูกำหนดการ",
-      importantUpdates: "ประกาศสำคัญ",
-      officialWebsite: "เว็บไซต์ทางการ",
-      quickInfo: "ข้อมูลเบื้องต้น",
-      gatesOpen: "เปิดประตู",
-      gatesOpenValue: "6:30 น.",
-      seatedBy: "กรุณานั่งให้เรียบร้อยภายใน",
-      seatedByValue: "45 นาทีก่อนเริ่มสัทสัง",
-      languageSupport: "ภาษา",
-      languageSupportValue: "อังกฤษและไทย",
-      parkingSummary: "ที่จอดรถ",
-      parkingSummaryValue: "จะแจ้งให้ทราบภายหลัง",
-      homePanelNote: "เวอร์ชันนี้ออกแบบให้คุณแก้ไขข้อความจากไฟล์เดียว และเปลี่ยนโลโก้ รูปภาพ แผนที่ หรือรายละเอียดที่ได้รับอนุมัติภายหลังได้โดยไม่ต้องสร้างเว็บไซต์ใหม่ทั้งหมด",
-      welcomeHeading: "ยินดีต้อนรับ",
-      welcomeBody: "นี่คือโครงสร้างเว็บไซต์อย่างเป็นทางการสำหรับงานสัทสังของท่านอาจารย์ที่กรุงเทพฯ ประเทศไทย การจัดวางหน้าเว็บใช้โครงสร้างหัวข้อหลักเดียวกับเว็บไซต์ Goshen เพื่อให้ผู้เข้าชมค้นหาข้อมูลได้ง่ายและคุ้นเคย",
-      welcomeBody2: "คุณสามารถใช้เว็บไซต์นี้ในการประกาศกำหนดการสุดท้าย รายละเอียดการเดินทาง คำแนะนำเรื่องที่พัก รายละเอียดพื้นที่สำหรับครอบครัว ข้อมูลผู้มีความต้องการพิเศษ และประกาศสำคัญต่าง ๆ",
-      invitedAreaHeading: "พื้นที่ที่ได้รับเชิญ",
-      invitedAreaBody: "เปลี่ยนส่วนนี้เป็นข้อความพื้นที่ที่ได้รับเชิญสำหรับประเทศไทยตามข้อความที่ได้รับการอนุมัติอย่างเป็นทางการ และสามารถเพิ่มข้อมูลสถานที่จัดงานอื่น ๆ ที่เกี่ยวข้องได้หากจำเป็น",
-      invitedAreaNote: "คำแนะนำ: ควรตรวจสอบให้ข้อความส่วนนี้ตรงกับถ้อยคำที่ได้รับอนุมัติอย่างเป็นทางการก่อนเผยแพร่จริง",
-      exploreSite: "สำรวจเว็บไซต์",
-      exploreSiteText: "ทุกหน้าสำคัญถูกเตรียมไว้แล้ว คลิกเข้าไปแต่ละหน้าและแทนที่ข้อความตัวอย่างด้วยรายละเอียดจริงของงานประเทศไทย",
-      footerNote: "แม่แบบเว็บไซต์นี้จัดทำสำหรับโดเมน Thailand Program และสามารถนำขึ้นเป็นเว็บไซต์แบบสแตติกได้ทันที",
-      copyright: "© 2026 Thailand Program",
-      editNoticeTitle: "หมายเหตุการแก้ไข",
-      editNoticeBody: "ข้อความทั้งหมดสามารถแก้ได้ในไฟล์ content.js ส่วนโลโก้ สี หมายเหตุส่วนหัว และรายละเอียดแต่ละหน้าสามารถอัปเดตภายหลังได้โดยไม่ต้องสร้างใหม่ทั้งเว็บไซต์"
-    }
-  },
-  homeCards: [
-    { file: "satsang-program.html", titleKey: "navSatsangProgram", text: { en: "Program timings, seating, restricted items, and main satsang-day instructions.", th: "กำหนดเวลา การนั่ง สิ่งของต้องห้าม และคำแนะนำหลักของวันงาน" } },
-    { file: "general-information.html", titleKey: "navGeneralInformation", text: { en: "Site overview, information tables, first aid, BAV, and general visitor guidance.", th: "ภาพรวมสถานที่ จุดข้อมูล ปฐมพยาบาล BAV และคำแนะนำทั่วไปสำหรับผู้มาร่วมงาน" } },
-    { file: "travel-transportation.html", titleKey: "navTravel", text: { en: "Airport guidance, route planning, pickup instructions, and transport notices.", th: "คำแนะนำสนามบิน เส้นทาง จุดรับส่ง และประกาศด้านการเดินทาง" } },
-    { file: "accommodation-guide.html", titleKey: "navAccommodation", text: { en: "Hotel suggestions, booking notes, area guidance, and room blocks.", th: "คำแนะนำโรงแรม ข้อสังเกตการจอง พื้นที่แนะนำ และบล็อกห้องพัก" } },
-    { file: "family-area.html", titleKey: "navFamilyArea", text: { en: "Family Area eligibility, child-age guidance, and parent instructions.", th: "เกณฑ์การใช้พื้นที่ครอบครัว ช่วงอายุเด็ก และคำแนะนำสำหรับผู้ปกครอง" } },
-    { file: "contact-information.html", titleKey: "navContact", text: { en: "Hotline, email, center address, and urgent communication updates.", th: "เบอร์โทร อีเมล ที่อยู่ และช่องทางประกาศเร่งด่วน" } }
-  ],
-  pages: {
-    "satsang-program": {
-      title: { en: "Satsang Program", th: "กำหนดการสัทสัง" },
-      lead: { en: "Use this page for the official timing, entry, seating, and satsang-day instructions.", th: "ใช้หน้านี้สำหรับกำหนดเวลา การเข้าพื้นที่ การนั่ง และคำแนะนำสำคัญของวันสัทสัง" },
-      sections: [
-        {
-          type: "table",
-          title: { en: "Program overview", th: "ภาพรวมกำหนดการ" },
-          rows: [
-            { label: { en: "Gates open", th: "เปิดประตู" }, value: { en: "6:30 am", th: "6:30 น." } },
-            { label: { en: "Hall opens for seating", th: "เปิดห้องสัทสังให้นั่ง" }, value: { en: "6:30 am", th: "6:30 น." } },
-            { label: { en: "Please be seated by", th: "กรุณานั่งให้เรียบร้อยภายใน" }, value: { en: "9:15 am", th: "9:15 น." } },
-            { label: { en: "Satsang starts", th: "เริ่มสัทสัง" }, value: { en: "10:00 am", th: "10:00 น." } },
-            { label: { en: "Site closes", th: "ปิดสถานที่" }, value: { en: "To be announced", th: "จะแจ้งให้ทราบภายหลัง" } }
+    nav: {
+      home: "Home",
+      program: "Satsang Program",
+      general: "General Information",
+      qa: "Question and Answer Procedures",
+      updates: "Important Updates",
+      family: "Family Area",
+      special: "Special Needs and Deaf Services",
+      travel: "Travel and Transportation",
+      parking: "Parking",
+      shuttles: "Hotel Shuttles",
+      buses: "Charter Buses",
+      accommodation: "Accommodation Guide",
+      dining: "Dining Guide",
+      contact: "Contact Information"
+    },
+    pages: {
+      home: {
+        title: "Welcome",
+        intro: "Use this page for the official announcement, invited area details, seat timing, gate opening, and first-read information.",
+        panels: [
+          {title:"Program Overview", text:"Add a short summary of the Bangkok program here, including invited area details, dates, times, and attendance notes."},
+          {title:"Important Reminder", text:"You can place key reminders here such as when attendees should be seated, what to bring, and where updates will be posted."}
+        ],
+        notice: {title:"Suggested use", text:"This file set is designed to be simple to maintain. Most text edits happen inside content.js, while layout and colors remain in styles.css."}
+      },
+      program: {
+        title: "Satsang Program",
+        intro: "Use this page for the schedule, seating guidance, satsang start times, seva timings, and any relevant notes for attendees.",
+        table: {
+          headers:["Day","Time","Activity","Notes"],
+          rows:[
+            ["Day 1","10:00 am","Morning satsang","Replace with official timing"],
+            ["Day 1","Afternoon","Seva / guidance","Optional sample content"],
+            ["Day 2","10:00 am","Morning satsang","Add final details here"]
           ]
-        },
-        {
-          type: "text",
-          title: { en: "Sample content to replace", th: "ข้อความตัวอย่างสำหรับแก้ไข" },
-          paragraphs: {
-            en: [
-              "Add the final Thailand program wording here. This can include arrival guidance, seating rules, translation arrangements, question-and-answer process, restricted items, parking requirements, family area note, and special needs support.",
-              "The Goshen site uses this page as the most complete overview for the main event day. For Thailand, this should probably become one of the most important pages on the website as well."
-            ],
-            th: [
-              "เพิ่มข้อความกำหนดการจริงของประเทศไทยในส่วนนี้ เช่น คำแนะนำการมาถึง กฎการนั่ง การแปลภาษา ขั้นตอนถามตอบ สิ่งของต้องห้าม ข้อกำหนดการจอดรถ พื้นที่สำหรับครอบครัว และการช่วยเหลือผู้มีความต้องการพิเศษ",
-              "เว็บไซต์ Goshen ใช้หน้านี้เป็นหน้าภาพรวมหลักของวันงาน ดังนั้นสำหรับประเทศไทย หน้านี้ก็ควรเป็นหนึ่งในหน้าที่สำคัญที่สุดของเว็บไซต์เช่นกัน"
-            ]
-          }
         }
-      ]
-    },
-    "general-information": {
-      title: { en: "General Information", th: "ข้อมูลทั่วไป" },
-      lead: { en: "Use this page for broad site guidance and services available during the program.", th: "ใช้หน้านี้สำหรับข้อมูลทั่วไปของสถานที่และบริการที่มีในช่วงจัดงาน" },
-      sections: [
-        { type: "bullet", title: { en: "Suggested topics", th: "หัวข้อที่แนะนำ" }, items: { en: ["Arrival and departure guidance", "Information tables", "Food availability", "Lost and found", "Books / Audio / Video sales", "First aid and local medical information"], th: ["คำแนะนำการมาถึงและการเดินทางกลับ", "จุดข้อมูล", "อาหารที่มีจำหน่าย", "ของหาย-ของพบ", "จุดจำหน่ายหนังสือ/เสียง/วิดีโอ", "ปฐมพยาบาลและข้อมูลทางการแพทย์ใกล้เคียง"] } },
-        { type: "note", title: { en: "Editing placeholder", th: "ตำแหน่งข้อความตัวอย่าง" }, body: { en: "Add the Bangkok-specific details once local seva teams confirm them.", th: "เพิ่มรายละเอียดเฉพาะของกรุงเทพฯ เมื่อทีมเซวาท้องถิ่นยืนยันข้อมูลแล้ว" } }
-      ]
-    },
-    "question-answer-procedures": {
-      title: { en: "Question and Answer Procedures", th: "ขั้นตอนถามตอบ" },
-      lead: { en: "Use this page for eligibility, selection, and audience instructions for the Q&A session.", th: "ใช้หน้านี้สำหรับเกณฑ์การเข้าร่วม การคัดเลือก และคำแนะนำสำหรับช่วงถามตอบ" },
-      sections: [
-        { type: "bullet", title: { en: "Typical guidelines", th: "แนวทางทั่วไป" }, items: { en: ["Eligibility age", "Random selection timing", "One question only", "Questions should be spiritual in nature", "No questions on behalf of others", "No long notes, poems, or letters"], th: ["อายุผู้มีสิทธิ์เข้าร่วม", "เวลาคัดเลือกแบบสุ่ม", "ถามได้เพียงหนึ่งคำถาม", "คำถามควรเป็นเรื่องทางจิตวิญญาณ", "ไม่ถามแทนผู้อื่น", "ไม่อ่านบันทึก บทกวี หรือจดหมายยาว ๆ"] } },
-        { type: "note", title: { en: "Important", th: "สำคัญ" }, body: { en: "Please replace all of this with the officially approved Thailand wording before publishing.", th: "กรุณาแทนที่ข้อความทั้งหมดนี้ด้วยข้อความที่ได้รับอนุมัติอย่างเป็นทางการสำหรับประเทศไทยก่อนเผยแพร่" } }
-      ]
-    },
-    "important-updates": {
-      title: { en: "Important Updates", th: "ประกาศสำคัญ" },
-      lead: { en: "A simple page for urgent notices and newly released instructions.", th: "หน้าสำหรับประกาศเร่งด่วนและคำแนะนำที่เพิ่งเผยแพร่" },
-      sections: [
-        { type: "updates", title: { en: "Current notices", th: "ประกาศปัจจุบัน" }, items: { en: ["No updates yet — replace these sample items as announcements are released.", "Parking pass release date to be announced.", "Hotel shuttle details to be announced."], th: ["ยังไม่มีประกาศใหม่ — เปลี่ยนรายการตัวอย่างนี้เมื่อมีประกาศจริง", "วันเปิดรับบัตรจอดรถจะแจ้งให้ทราบภายหลัง", "รายละเอียดรถรับส่งโรงแรมจะแจ้งให้ทราบภายหลัง"] } } }
-      ]
-    },
-    "family-area": {
-      title: { en: "Family Area", th: "พื้นที่สำหรับครอบครัว" },
-      lead: { en: "Use this page for child age guidance, parent responsibilities, and Family Area rules.", th: "ใช้หน้านี้สำหรับเกณฑ์อายุเด็ก ความรับผิดชอบของผู้ปกครอง และกฎของพื้นที่ครอบครัว" },
-      sections: [
-        { type: "text", title: { en: "Placeholder guidance", th: "คำแนะนำตัวอย่าง" }, paragraphs: { en: ["Children under the approved age threshold may be required to attend the Family Area with a parent or guardian.", "Parents and guardians remain responsible for their children at all times while on site."], th: ["เด็กที่มีอายุต่ำกว่าเกณฑ์ที่กำหนดอาจต้องอยู่ในพื้นที่ครอบครัวพร้อมผู้ปกครองหรือผู้ดูแล", "ผู้ปกครองหรือผู้ดูแลต้องรับผิดชอบดูแลเด็กตลอดเวลาขณะอยู่ในสถานที่จัดงาน"] } } }
-      ]
-    },
-    "special-needs": {
-      title: { en: "Special Needs & Deaf Services", th: "ผู้มีความต้องการพิเศษและบริการสำหรับผู้บกพร่องทางการได้ยิน" },
-      lead: { en: "Use this page for applications, accessibility instructions, and language/hearing support details.", th: "ใช้หน้านี้สำหรับแบบฟอร์ม คำแนะนำด้านการเข้าถึง และรายละเอียดการช่วยเหลือด้านภาษา/การได้ยิน" },
-      sections: [
-        { type: "bullet", title: { en: "Suggested content", th: "เนื้อหาที่แนะนำ" }, items: { en: ["Mobility-impaired access", "Drop-off instructions", "Application forms", "Closed caption or sign-language arrangements", "Medical equipment note"], th: ["การเข้าถึงสำหรับผู้มีข้อจำกัดด้านการเคลื่อนไหว", "คำแนะนำจุดส่งลง", "แบบฟอร์มการขอความช่วยเหลือ", "การจัดจอคำบรรยายหรือภาษามือ", "ข้อสังเกตเกี่ยวกับอุปกรณ์การแพทย์"] } } }
-      ]
-    },
-    "travel-transportation": {
-      title: { en: "Travel & Transportation", th: "การเดินทางและการขนส่ง" },
-      lead: { en: "Use this page for airport guidance, directions, and local transport instructions.", th: "ใช้หน้านี้สำหรับข้อมูลสนามบิน เส้นทาง และคำแนะนำการเดินทางในพื้นที่" },
-      sections: [
-        { type: "text", title: { en: "Recommended sections", th: "หัวข้อที่แนะนำ" }, paragraphs: { en: ["Add nearest airport information, arrival suggestions, route maps, ride-share notes, and official pickup/drop-off instructions here.", "If parking is limited, this page should also push visitors toward shuttle buses or organized transportation."], th: ["เพิ่มข้อมูลสนามบินที่ใกล้ที่สุด คำแนะนำการเดินทาง แผนที่ เส้นทาง ride-share และจุดรับส่งอย่างเป็นทางการในส่วนนี้", "หากที่จอดรถมีจำกัด หน้านี้ควรช่วยแนะนำให้ผู้เข้าร่วมใช้รถรับส่งหรือการเดินทางที่จัดไว้ด้วย"] } } }
-      ]
-    },
-    "parking": {
-      title: { en: "Parking", th: "ที่จอดรถ" },
-      lead: { en: "Use this page for parking pass rules, HOV guidance, maps, and vehicle restrictions.", th: "ใช้หน้านี้สำหรับข้อกำหนดบัตรจอดรถ การใช้รถหลายคน แผนที่ และข้อจำกัดเกี่ยวกับยานพาหนะ" },
-      sections: [
-        { type: "note", title: { en: "Sample note", th: "ตัวอย่างหมายเหตุ" }, body: { en: "Parking details for Bangkok can be added here once the local venue team confirms on-site and remote parking arrangements.", th: "สามารถเพิ่มรายละเอียดที่จอดรถสำหรับกรุงเทพฯ ได้ที่นี่ เมื่อทีมสถานที่ยืนยันการจัดที่จอดรถภายในและภายนอกแล้ว" } } }
-      ]
-    },
-    "hotel-shuttles": {
-      title: { en: "Hotel Shuttles", th: "รถรับส่งโรงแรม" },
-      lead: { en: "Use this page for shuttle routes, hotel lists, timings, and boarding instructions.", th: "ใช้หน้านี้สำหรับเส้นทางรถรับส่ง รายชื่อโรงแรม เวลาเดินรถ และคำแนะนำการขึ้นรถ" },
-      sections: [
-        { type: "updates", title: { en: "Shuttle notice", th: "ประกาศรถรับส่ง" }, items: { en: ["Hotel shuttle information will be published as it becomes available."], th: ["ข้อมูลรถรับส่งโรงแรมจะเผยแพร่เมื่อมีรายละเอียดพร้อมแล้ว"] } } }
-      ]
-    },
-    "charter-buses": {
-      title: { en: "Charter Buses", th: "รถบัสเช่าเหมาลำ" },
-      lead: { en: "Use this page for outstation buses, booking contacts, pickup points, and instructions.", th: "ใช้หน้านี้สำหรับรถบัสจากต่างจังหวัด ช่องทางจอง จุดขึ้นรถ และคำแนะนำต่าง ๆ" },
-      sections: [
-        { type: "updates", title: { en: "Bus notice", th: "ประกาศรถบัส" }, items: { en: ["Charter bus information will be published as it becomes available."], th: ["ข้อมูลรถบัสเช่าเหมาลำจะเผยแพร่เมื่อมีรายละเอียดพร้อมแล้ว"] } } }
-      ]
-    },
-    "accommodation-guide": {
-      title: { en: "Accommodation Guide", th: "คู่มือที่พัก" },
-      lead: { en: "Use this page for recommended hotels, room blocks, area maps, and booking notes.", th: "ใช้หน้านี้สำหรับโรงแรมแนะนำ บล็อกห้องพัก แผนที่พื้นที่ และข้อสังเกตการจอง" },
-      sections: [
-        { type: "text", title: { en: "Suggested format", th: "รูปแบบที่แนะนำ" }, paragraphs: { en: ["List hotels by distance or area, include booking notes, and mention whether shuttle service is available.", "You can later add tables for hotel name, area, distance, contact number, and shuttle availability."], th: ["จัดรายชื่อโรงแรมตามระยะทางหรือพื้นที่ พร้อมข้อสังเกตการจอง และระบุว่ามีรถรับส่งหรือไม่", "ภายหลังสามารถเพิ่มตารางชื่อโรงแรม พื้นที่ ระยะทาง เบอร์ติดต่อ และการมีรถรับส่งได้"] } } }
-      ]
-    },
-    "dining-guide": {
-      title: { en: "Dining Guide", th: "คู่มือร้านอาหาร" },
-      lead: { en: "Use this page for nearby vegetarian dining, food on site, and local recommendations.", th: "ใช้หน้านี้สำหรับร้านอาหารมังสวิรัติใกล้เคียง อาหารภายในงาน และคำแนะนำในพื้นที่" },
-      sections: [
-        { type: "bullet", title: { en: "Suggested entries", th: "หัวข้อที่แนะนำ" }, items: { en: ["On-site food details", "Nearby vegetarian restaurants", "Shopping mall food courts", "Delivery app recommendations", "Opening hours and distance notes"], th: ["รายละเอียดอาหารภายในงาน", "ร้านอาหารมังสวิรัติใกล้เคียง", "ฟู้ดคอร์ทในห้าง", "คำแนะนำการสั่งเดลิเวอรี", "เวลาเปิดปิดและระยะทาง"] } } }
-      ]
-    },
-    "contact-information": {
-      title: { en: "Contact Information", th: "ข้อมูลติดต่อ" },
-      lead: { en: "Use this page for phone numbers, email addresses, site address, and official communication channels.", th: "ใช้หน้านี้สำหรับเบอร์โทร อีเมล ที่อยู่สถานที่ และช่องทางสื่อสารอย่างเป็นทางการ" },
-      sections: [
-        { type: "contact",
-          entries: [
-            { label: { en: "Program website", th: "เว็บไซต์งาน" }, value: "www.thailandprogram.org" },
-            { label: { en: "Program email", th: "อีเมลงาน" }, value: "info@thailandprogram.org" },
-            { label: { en: "Phone", th: "โทรศัพท์" }, value: "+66 (0)0 000 0000" },
-            { label: { en: "Address", th: "ที่อยู่" }, value: "Bangkok, Thailand" }
+      },
+      general: {
+        title: "General Information",
+        intro: "Place information here about admissions, what to bring, dress guidelines, weather expectations, venue etiquette, and general planning advice.",
+        panels:[
+          {title:"Before Arrival", list:["Confirm travel and accommodation early.","Review official updates before departure.","Keep contact details handy."]},
+          {title:"At the Venue", list:["Arrive with enough time to be seated.","Follow volunteer directions for entry and movement.","Keep the environment quiet and orderly."]}
+        ]
+      },
+      qa: {
+        title: "Question and Answer Procedures",
+        intro: "Explain who may attend, how questions are submitted, what language support is available, and the expected procedure on the day.",
+        panels:[
+          {title:"Procedure Outline", text:"Describe the sequence clearly and simply so participants know exactly what to expect before arriving."},
+          {title:"Translation Support", text:"Mention whether English, Thai, Hindi, Punjabi, or other interpretation arrangements will be available."}
+        ]
+      },
+      updates: {
+        title: "Important Updates",
+        intro: "Use this section for the latest notices. It can later become the first place volunteers update when there are schedule or transport changes.",
+        panels:[
+          {title:"Update Box 1", text:"Example: Shuttle timing adjusted for Saturday morning."},
+          {title:"Update Box 2", text:"Example: Accommodation list revised on April 10, 2026."}
+        ]
+      },
+      family: {
+        title: "Family Area",
+        intro: "Share information for families attending with children, including any quiet areas, facilities, feeding areas, or volunteer assistance points.",
+        panels:[
+          {title:"Family Guidance", text:"Clarify what facilities are available and any expectations for supervision and movement."},
+          {title:"Practical Support", text:"Mention essentials such as stroller access, changing facilities, or family waiting areas if applicable."}
+        ]
+      },
+      special: {
+        title: "Special Needs and Deaf Services",
+        intro: "Use this page for accessibility information, hearing support, wheelchair access, volunteer assistance, and any pre-arrival request process.",
+        panels:[
+          {title:"Accessibility", list:["Wheelchair entry points","Reserved seating guidance","Volunteer contact point"]},
+          {title:"Deaf Services", list:["Interpretation support details","Where to sit","How to request assistance in advance"]}
+        ]
+      },
+      travel: {
+        title: "Travel and Transportation",
+        intro: "Explain arrival in Bangkok, airport options, transfer suggestions, venue travel times, and local transport guidance.",
+        panels:[
+          {title:"For International Visitors", text:"Add airport recommendations, immigration reminders, and suggested transport options from airport to hotel and venue."},
+          {title:"For Local Attendees", text:"Add route suggestions, nearest stations, and traffic planning notes for Bangkok."}
+        ]
+      },
+      parking: {
+        title: "Parking",
+        intro: "Use this page for parking maps, on-site vehicle instructions, drop-off points, and coach or van organization.",
+        panels:[
+          {title:"Parking Guidance", text:"Explain whether parking is limited, whether passes are needed, and what time lots open."},
+          {title:"Drop-Off Area", text:"Add a simple explanation for families, elderly attendees, and accessible drop-off arrangements."}
+        ]
+      },
+      shuttles: {
+        title: "Hotel Shuttles",
+        intro: "Add hotel pickup points, timing windows, boarding rules, and contact instructions for shuttle coordination.",
+        table:{
+          headers:["Hotel","Pickup","Return","Notes"],
+          rows:[
+            ["Sample Hotel A","8:00 am","12:30 pm","Replace with final schedule"],
+            ["Sample Hotel B","8:15 am","12:45 pm","Replace with final schedule"]
           ]
-        },
-        { type: "note", title: { en: "Reminder", th: "หมายเหตุ" }, body: { en: "Replace these placeholders with the real Thailand contact details before launch.", th: "โปรดแทนที่ข้อมูลตัวอย่างนี้ด้วยข้อมูลติดต่อจริงของประเทศไทยก่อนเปิดใช้งาน" } }
+        }
+      },
+      buses: {
+        title: "Charter Buses",
+        intro: "Use this section for charter routes from other cities or provinces, booking instructions, and meeting point guidance.",
+        panels:[
+          {title:"Route Planning", text:"List departure cities, who is eligible, and how buses will be assigned."},
+          {title:"On the Day", text:"Provide check-in timing, luggage rules, and emergency contact details."}
+        ]
+      },
+      accommodation: {
+        title: "Accommodation Guide",
+        intro: "Add recommended hotels, rate notes, distance to venue, shuttle availability, and reservation instructions.",
+        table:{
+          headers:["Hotel","Area","Travel Time","Notes"],
+          rows:[
+            ["Sample Hotel 1","Bangkok","20 min","Add website / rate / shuttle note"],
+            ["Sample Hotel 2","Bangkok","35 min","Add website / rate / shuttle note"]
+          ]
+        }
+      },
+      dining: {
+        title: "Dining Guide",
+        intro: "Use this page for nearby vegetarian dining, on-site meal arrangements, local food guidance, and timing notes.",
+        panels:[
+          {title:"Nearby Dining", text:"List vegetarian-friendly options by hotel area or by distance from the venue."},
+          {title:"Meal Notes", text:"Mention meal timings, whether food is available on-site, and any practical reminders."}
+        ]
+      },
+      contact: {
+        title: "Contact Information",
+        intro: "This page should include your official phone numbers, email, volunteer desks, emergency lines, and response hours.",
+        panels:[
+          {title:"General Contact", text:"Add your official website email and main program helpline here."},
+          {title:"Volunteer & Travel Help", text:"Add dedicated numbers for accommodation, shuttle, travel, and accessibility questions if needed."}
+        ]
+      }
+    }
+  },
+  th: {
+    siteName: "Thailand Program 2026",
+    siteSubtitle: "โปรแกรมสัทสังของท่านอาจารย์ • กรุงเทพฯ • เมษายน 2026",
+    official: "เว็บไซต์ข้อมูลอย่างเป็นทางการ",
+    menuTitle: "เมนูข้อมูลโปรแกรม",
+    menuSub: "โครงสร้างเว็บไซต์นี้อ้างอิงจากเว็บไซต์โปรแกรม Goshen",
+    footerTitle: "Thailand Program 2026",
+    footerLine1: "เปลี่ยนส่วนท้ายนี้เป็นชื่อองค์กร ที่อยู่ เบอร์โทรศัพท์ และลิขสิทธิ์อย่างเป็นทางการ",
+    footerLine2: "เว็บไซต์แบบ static พร้อมใช้งานบน GitHub Pages, Cloudflare Pages หรือ Netlify",
+    hero: {
+      title: "โปรแกรมสัทสังของท่านอาจารย์ที่กรุงเทพฯ",
+      text: "Version 4 สำหรับใช้งานจริงนี้ใช้รูปแบบหลายหน้า โทนภาพใกล้เคียงเว็บไซต์ Goshen รองรับภาษาอังกฤษและไทย และแก้ไขได้ง่ายก่อนนำขึ้นโดเมนจริง",
+      seal: "Thailand Program\nBangkok\nApril 2026",
+      meta: [
+        ["สถานที่", "ใส่ชื่อสถานที่จัดงานและที่อยู่เต็มในกรุงเทพฯ"],
+        ["วันที่", "ใส่วันและเวลาจริงของโปรแกรมเดือนเมษายน 2026"],
+        ["ภาษา", "ระบบสลับภาษาอังกฤษและไทยถูกสร้างไว้แล้ว"],
+        ["สถานะ", "พร้อมสำหรับโลโก้ แผนที่ รายชื่อโรงแรม การเดินทาง และประกาศสำคัญ"]
       ]
+    },
+    nav: {
+      home: "หน้าหลัก",
+      program: "โปรแกรมสัทสัง",
+      general: "ข้อมูลทั่วไป",
+      qa: "ขั้นตอนถาม-ตอบ",
+      updates: "ประกาศสำคัญ",
+      family: "พื้นที่สำหรับครอบครัว",
+      special: "บริการผู้มีความต้องการพิเศษและผู้บกพร่องทางการได้ยิน",
+      travel: "การเดินทางและขนส่ง",
+      parking: "ที่จอดรถ",
+      shuttles: "รถรับส่งจากโรงแรม",
+      buses: "รถบัสเช่าเหมาลำ",
+      accommodation: "คู่มือที่พัก",
+      dining: "คู่มืออาหาร",
+      contact: "ข้อมูลติดต่อ"
+    },
+    pages: {
+      home: {
+        title: "ยินดีต้อนรับ",
+        intro: "ใช้หน้านี้สำหรับประกาศอย่างเป็นทางการ ข้อมูลพื้นที่เชิญเข้าร่วม เวลาเข้าที่นั่ง เวลาเปิดประตู และข้อมูลสำคัญที่ควรอ่านก่อน",
+        panels: [
+          {title:"ภาพรวมโปรแกรม", text:"เพิ่มคำอธิบายสั้น ๆ ของโปรแกรมที่กรุงเทพฯ รวมถึงพื้นที่เชิญเข้าร่วม วัน เวลา และหมายเหตุเรื่องการเข้าร่วม"},
+          {title:"ข้อเตือนใจสำคัญ", text:"คุณสามารถใส่คำแนะนำหลักตรงนี้ เช่น ควรนั่งให้เรียบร้อยก่อนเวลา สิ่งที่ควรนำมา และจุดที่ติดตามประกาศอัปเดต"}
+        ],
+        notice: {title:"การใช้งานที่แนะนำ", text:"ชุดไฟล์นี้ออกแบบมาให้ดูแลง่าย การแก้ไขข้อความส่วนใหญ่ทำใน content.js ส่วนเลย์เอาต์และสีอยู่ใน styles.css"}
+      },
+      program: {
+        title: "โปรแกรมสัทสัง",
+        intro: "ใช้หน้านี้สำหรับตารางเวลา เวลานั่ง เวลาสัทสัง เวลาบริการ และคำแนะนำที่เกี่ยวข้องสำหรับผู้เข้าร่วม",
+        table: {
+          headers:["วัน","เวลา","กิจกรรม","หมายเหตุ"],
+          rows:[
+            ["วันแรก","10:00 น.","สัทสังภาคเช้า","เปลี่ยนเป็นเวลาจริง"],
+            ["วันแรก","ช่วงบ่าย","บริการ / คำแนะนำ","ตัวอย่างเนื้อหาเพิ่มเติม"],
+            ["วันที่สอง","10:00 น.","สัทสังภาคเช้า","ใส่รายละเอียดจริงตรงนี้"]
+          ]
+        }
+      },
+      general: {
+        title: "ข้อมูลทั่วไป",
+        intro: "ใส่ข้อมูลเกี่ยวกับการเข้าร่วม สิ่งที่ควรนำมา แนวทางการแต่งกาย สภาพอากาศ มารยาทในสถานที่ และคำแนะนำทั่วไป",
+        panels:[
+          {title:"ก่อนเดินทางมาถึง", list:["ยืนยันการเดินทางและที่พักล่วงหน้า","ตรวจดูประกาศล่าสุดก่อนออกเดินทาง","เก็บข้อมูลติดต่อไว้ให้พร้อม"]},
+          {title:"เมื่อมาถึงสถานที่", list:["มาถึงให้ทันเวลาก่อนเริ่มนั่ง","ปฏิบัติตามคำแนะนำของอาสาสมัคร","ช่วยกันรักษาความสงบเรียบร้อย"]}
+        ]
+      },
+      qa: {
+        title: "ขั้นตอนถาม-ตอบ",
+        intro: "อธิบายว่าใครเข้าร่วมได้ ส่งคำถามอย่างไร มีการแปลภาษาแบบใด และลำดับขั้นตอนในวันงานเป็นอย่างไร",
+        panels:[
+          {title:"ลำดับขั้นตอน", text:"อธิบายขั้นตอนให้ชัดเจนและเรียบง่าย เพื่อให้ผู้เข้าร่วมทราบล่วงหน้าว่าควรคาดหวังอะไร"},
+          {title:"การช่วยแปลภาษา", text:"ระบุได้ว่าจะมีการช่วยแปลเป็นภาษาอังกฤษ ไทย ฮินดี ปัญจาบ หรือภาษาอื่นหรือไม่"}
+        ]
+      },
+      updates: {
+        title: "ประกาศสำคัญ",
+        intro: "ใช้ส่วนนี้สำหรับประกาศล่าสุด ภายหลังสามารถให้ทีมอาสาสมัครเข้ามาอัปเดตเมื่อมีการเปลี่ยนแปลงเรื่องกำหนดการหรือการเดินทาง",
+        panels:[
+          {title:"กล่องประกาศ 1", text:"ตัวอย่าง: ปรับเวลา shuttle เช้าวันเสาร์"},
+          {title:"กล่องประกาศ 2", text:"ตัวอย่าง: อัปเดตรายชื่อที่พักเมื่อวันที่ 10 เมษายน 2026"}
+        ]
+      },
+      family: {
+        title: "พื้นที่สำหรับครอบครัว",
+        intro: "แชร์ข้อมูลสำหรับครอบครัวที่มาพร้อมเด็ก เช่น พื้นที่เงียบ สิ่งอำนวยความสะดวก พื้นที่ให้อาหาร หรือจุดช่วยเหลือจากอาสาสมัคร",
+        panels:[
+          {title:"แนวทางสำหรับครอบครัว", text:"ชี้แจงว่าสถานที่มีสิ่งอำนวยความสะดวกอะไรบ้าง และข้อควรปฏิบัติเกี่ยวกับการดูแลเด็กและการเคลื่อนไหวภายในงาน"},
+          {title:"การช่วยเหลือที่เป็นประโยชน์", text:"กล่าวถึงสิ่งจำเป็น เช่น ทางเข้ารถเข็นเด็ก จุดเปลี่ยนผ้าอ้อม หรือพื้นที่พักสำหรับครอบครัว ถ้ามี"}
+        ]
+      },
+      special: {
+        title: "บริการผู้มีความต้องการพิเศษและผู้บกพร่องทางการได้ยิน",
+        intro: "ใช้หน้านี้สำหรับข้อมูลด้านการเข้าถึง การช่วยฟัง ทางลาดรถเข็น การช่วยเหลือจากอาสาสมัคร และขั้นตอนการแจ้งความต้องการล่วงหน้า",
+        panels:[
+          {title:"การเข้าถึงสถานที่", list:["จุดทางเข้ารถเข็น","แนวทางที่นั่งสำรอง","จุดติดต่ออาสาสมัคร"]},
+          {title:"บริการผู้บกพร่องทางการได้ยิน", list:["รายละเอียดการแปล / ล่าม","บริเวณที่ควรนั่ง","วิธีแจ้งขอความช่วยเหลือล่วงหน้า"]}
+        ]
+      },
+      travel: {
+        title: "การเดินทางและขนส่ง",
+        intro: "อธิบายการเดินทางเข้ากรุงเทพฯ ตัวเลือกสนามบิน วิธีเดินทางต่อ เวลาเดินทางไปสถานที่จัดงาน และคำแนะนำเรื่องการเดินทางภายในเมือง",
+        panels:[
+          {title:"สำหรับผู้เดินทางจากต่างประเทศ", text:"เพิ่มคำแนะนำเรื่องสนามบิน การผ่านตรวจคนเข้าเมือง และวิธีเดินทางจากสนามบินไปโรงแรมหรือสถานที่จัดงาน"},
+          {title:"สำหรับผู้เข้าร่วมในประเทศ", text:"เพิ่มคำแนะนำเรื่องเส้นทาง สถานีใกล้เคียง และการวางแผนเผื่อการจราจรในกรุงเทพฯ"}
+        ]
+      },
+      parking: {
+        title: "ที่จอดรถ",
+        intro: "ใช้หน้านี้สำหรับแผนผังที่จอดรถ คำแนะนำรถส่วนตัว จุดรับส่ง และการจัดการรถบัสหรือรถตู้",
+        panels:[
+          {title:"คำแนะนำเรื่องที่จอดรถ", text:"อธิบายว่าที่จอดรถมีจำกัดหรือไม่ ต้องใช้บัตรผ่านหรือไม่ และลานจอดเปิดกี่โมง"},
+          {title:"จุดรับส่ง", text:"เพิ่มคำอธิบายสั้น ๆ สำหรับครอบครัว ผู้สูงอายุ และจุดลงรถสำหรับผู้ต้องการความช่วยเหลือพิเศษ"}
+        ]
+      },
+      shuttles: {
+        title: "รถรับส่งจากโรงแรม",
+        intro: "เพิ่มจุดขึ้นรถ เวลาโดยประมาณ กติกาการขึ้นรถ และข้อมูลติดต่อสำหรับการประสานงานรถรับส่ง",
+        table:{
+          headers:["โรงแรม","เวลารับ","เวลาส่งกลับ","หมายเหตุ"],
+          rows:[
+            ["โรงแรมตัวอย่าง A","8:00 น.","12:30 น.","เปลี่ยนเป็นตารางจริงภายหลัง"],
+            ["โรงแรมตัวอย่าง B","8:15 น.","12:45 น.","เปลี่ยนเป็นตารางจริงภายหลัง"]
+          ]
+        }
+      },
+      buses: {
+        title: "รถบัสเช่าเหมาลำ",
+        intro: "ใช้ส่วนนี้สำหรับเส้นทางรถบัสจากจังหวัดหรือเมืองอื่น วิธีจอง และจุดนัดหมายขึ้นรถ",
+        panels:[
+          {title:"การวางแผนเส้นทาง", text:"ระบุเมืองต้นทาง ผู้ที่มีสิทธิ์ใช้บริการ และวิธีจัดสรรรถบัส"},
+          {title:"ในวันเดินทาง", text:"ให้ข้อมูลเรื่องเวลาเช็กอิน กฎเรื่องสัมภาระ และเบอร์ติดต่อกรณีฉุกเฉิน"}
+        ]
+      },
+      accommodation: {
+        title: "คู่มือที่พัก",
+        intro: "เพิ่มรายชื่อโรงแรมที่แนะนำ ระยะทางไปสถานที่จัดงาน ความพร้อมของ shuttle และคำแนะนำเรื่องการจอง",
+        table:{
+          headers:["โรงแรม","พื้นที่","เวลาเดินทาง","หมายเหตุ"],
+          rows:[
+            ["โรงแรมตัวอย่าง 1","กรุงเทพฯ","20 นาที","เพิ่มเว็บไซต์ / ราคา / หมายเหตุเรื่อง shuttle"],
+            ["โรงแรมตัวอย่าง 2","กรุงเทพฯ","35 นาที","เพิ่มเว็บไซต์ / ราคา / หมายเหตุเรื่อง shuttle"]
+          ]
+        }
+      },
+      dining: {
+        title: "คู่มืออาหาร",
+        intro: "ใช้หน้านี้สำหรับร้านอาหารมังสวิรัติใกล้เคียง การจัดอาหารในสถานที่ และคำแนะนำเรื่องเวลารับประทานอาหาร",
+        panels:[
+          {title:"ร้านอาหารใกล้เคียง", text:"ระบุร้านอาหารมังสวิรัติหรือร้านที่เหมาะสม โดยแบ่งตามย่านโรงแรมหรือระยะทางจากสถานที่จัดงาน"},
+          {title:"หมายเหตุเรื่องอาหาร", text:"ระบุช่วงเวลาอาหาร มีอาหารในสถานที่หรือไม่ และคำแนะนำที่เป็นประโยชน์สำหรับผู้เข้าร่วม"}
+        ]
+      },
+      contact: {
+        title: "ข้อมูลติดต่อ",
+        intro: "หน้านี้ควรใส่เบอร์โทรศัพท์ อีเมล จุดช่วยเหลือของอาสาสมัคร เบอร์ฉุกเฉิน และช่วงเวลาที่สามารถติดต่อได้",
+        panels:[
+          {title:"ติดต่อทั่วไป", text:"ใส่อีเมลเว็บไซต์และเบอร์หลักของโปรแกรมตรงนี้"},
+          {title:"ความช่วยเหลือด้านอาสาสมัครและการเดินทาง", text:"เพิ่มเบอร์เฉพาะสำหรับที่พัก shuttle การเดินทาง และคำถามเรื่องการเข้าถึง ถ้าจำเป็น"}
+        ]
+      }
     }
   }
 };

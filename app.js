@@ -1,206 +1,91 @@
+(function(){
+  const pageOrder = ['home','program','general','qa','updates','family','special','travel','parking','shuttles','buses','accommodation','dining','contact'];
+  const langButtons = Array.from(document.querySelectorAll('.lang-btn'));
+  const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  const sidebar = document.getElementById('sidebar');
+  const currentPage = document.body.dataset.page || 'home';
 
-(function () {
-  const SITE = window.SITE_CONTENT;
-  const pageId = document.body.dataset.page;
-  let currentLang = localStorage.getItem("thailandProgramLang") || SITE.settings.defaultLanguage;
+  function $(id){ return document.getElementById(id); }
+  function getLang(){ return localStorage.getItem('tp_lang') || 'en'; }
+  function setLang(lang){ localStorage.setItem('tp_lang', lang); render(lang); }
 
-  function t(key) {
-    return SITE.translations[currentLang][key] || SITE.translations.en[key] || key;
-  }
+  function render(lang){
+    const t = window.SITE_CONTENT[lang] || window.SITE_CONTENT.en;
+    document.documentElement.lang = lang;
 
-  function localized(value) {
-    if (!value) return "";
-    if (typeof value === "string") return value;
-    return value[currentLang] || value.en || "";
-  }
+    $('brandEyebrow').textContent = t.official;
+    $('siteTitle').textContent = t.siteName;
+    $('siteSubtitle').textContent = t.siteSubtitle;
+    $('sidebarTitle').textContent = t.menuTitle;
+    $('sidebarSub').textContent = t.menuSub;
+    $('footerTitle').textContent = t.footerTitle;
+    $('footerLine1').textContent = t.footerLine1;
+    $('footerLine2').textContent = t.footerLine2;
 
-  function buildHeader() {
-    const header = document.getElementById("site-header");
-    if (!header) return;
+    const menu = $('menu');
+    menu.innerHTML = pageOrder.map(key => {
+      const href = key === 'home' ? 'index.html' : `${key}.html`;
+      const active = key === currentPage ? 'active' : '';
+      return `<a href="${href}" class="${active}">${t.nav[key]}</a>`;
+    }).join('');
 
-    const navLinks = SITE.navigation.map(item => {
-      const isActive = (pageId === "home" && item.slug === "index") || pageId === item.slug;
-      return `<a class="nav-link ${isActive ? "active" : ""}" href="${item.file}">${t(item.labelKey)}</a>`;
-    }).join("");
-
-    header.innerHTML = `
-      <header class="site-header">
-        <div class="top-strip">
-          <div class="container top-strip-inner">
-            <div>${t("heroEyebrow")}</div>
-            <div>${localized(SITE.settings.headerNote)}</div>
-          </div>
-        </div>
-        <div class="container topbar">
-          <a class="brand" href="index.html" aria-label="${SITE.settings.siteName}">
-            <div class="brand-mark">${SITE.settings.brandInitials || 'TP'}</div>
-            <div class="brand-copy">
-              <strong>${localized(SITE.settings.logoText)}</strong>
-              <span>${SITE.settings.domain}</span>
-            </div>
-          </a>
-          <div class="header-tools desktop-only">
-            <div class="lang-switch">
-              <span>${t("changeLanguage")}</span>
-              <button class="lang-btn ${currentLang === "en" ? "active" : ""}" data-lang="en">${t("english")}</button>
-              <button class="lang-btn ${currentLang === "th" ? "active" : ""}" data-lang="th">${t("thai")}</button>
-            </div>
-          </div>
-          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-        </div>
-        <nav class="nav-wrap" id="navWrap">
-          <div class="container nav-inner">
-            <div class="nav-links">${navLinks}</div>
-            <div class="lang-switch mobile-only">
-              <span>${t("changeLanguage")}</span>
-              <button class="lang-btn ${currentLang === "en" ? "active" : ""}" data-lang="en">${t("english")}</button>
-              <button class="lang-btn ${currentLang === "th" ? "active" : ""}" data-lang="th">${t("thai")}</button>
-            </div>
-          </div>
-        </nav>
-      </header>
-    `;
-  }
-
-  function buildFooter() {
-    const footer = document.getElementById("site-footer");
-    if (!footer) return;
-    footer.innerHTML = `
-      <footer class="site-footer">
-        <div class="container footer-grid">
-          <div class="footer-block">
-            <strong>${localized(SITE.settings.logoText)}</strong>
-            <p>${t("footerNote")}</p>
-          </div>
-          <div class="footer-block">
-            <strong>${t("editNoticeTitle")}</strong>
-            <p>${t("editNoticeBody")}</p>
-          </div>
-          <div class="footer-block">
-            <strong>${t("navContact")}</strong>
-            <p>${SITE.settings.domain}</p>
-            <p>${t("copyright")}</p>
-          </div>
-        </div>
-      </footer>
-    `;
-  }
-
-  function applyTranslations() {
-    document.documentElement.lang = currentLang;
-    document.querySelectorAll("[data-i18n]").forEach(el => {
-      el.textContent = t(el.dataset.i18n);
-    });
-  }
-
-  function buildHomeCards() {
-    const wrap = document.getElementById("home-cards");
-    if (!wrap) return;
-    wrap.innerHTML = SITE.homeCards.map(card => `
-      <a class="card card-link" href="${card.file}">
-        <h3>${t(card.titleKey)}</h3>
-        <p>${localized(card.text)}</p>
-        <span class="card-arrow">→</span>
-      </a>
-    `).join("");
-  }
-
-  function renderSection(section) {
-    if (section.type === "text") {
-      return `
-        <section class="card content-card">
-          <h2>${localized(section.title)}</h2>
-          ${(section.paragraphs[currentLang] || section.paragraphs.en).map(p => `<p>${p}</p>`).join("")}
-        </section>
-      `;
+    if (currentPage === 'home') {
+      $('heroTitle').textContent = t.hero.title;
+      $('heroText').textContent = t.hero.text;
+      $('sealText').innerHTML = `<div>${t.hero.seal.replace(/\n/g,'<br>')}</div>`;
+      $('heroMeta').innerHTML = t.hero.meta.map(([label, value]) => `
+        <div class="meta-card">
+          <div class="meta-label">${label}</div>
+          <div class="meta-value">${value}</div>
+        </div>`).join('');
     }
-    if (section.type === "bullet") {
-      return `
-        <section class="card content-card">
-          <h2>${localized(section.title)}</h2>
-          <ul class="bullet-list">${(section.items[currentLang] || section.items.en).map(i => `<li>${i}</li>`).join("")}</ul>
-        </section>
-      `;
+
+    const page = t.pages[currentPage];
+    if(page){
+      $('pageTitle').textContent = page.title;
+      $('pageIntro').textContent = page.intro;
+      const contentWrap = $('pageContent');
+      contentWrap.innerHTML = '';
+
+      if(page.panels){
+        const grid = document.createElement('div');
+        grid.className = 'panel-grid';
+        page.panels.forEach(panel => {
+          const card = document.createElement('div');
+          card.className = 'panel';
+          let html = `<h3>${panel.title}</h3>`;
+          if(panel.text) html += `<p>${panel.text}</p>`;
+          if(panel.list) html += `<ul>${panel.list.map(item => `<li>${item}</li>`).join('')}</ul>`;
+          card.innerHTML = html;
+          grid.appendChild(card);
+        });
+        contentWrap.appendChild(grid);
+      }
+
+      if(page.table){
+        const wrap = document.createElement('div');
+        wrap.className = 'table-wrap';
+        wrap.innerHTML = `
+          <table>
+            <thead><tr>${page.table.headers.map(h => `<th>${h}</th>`).join('')}</tr></thead>
+            <tbody>${page.table.rows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody>
+          </table>`;
+        contentWrap.appendChild(wrap);
+      }
+
+      if(page.notice){
+        const notice = document.createElement('div');
+        notice.className = 'notice';
+        notice.innerHTML = `<h3>${page.notice.title}</h3><p>${page.notice.text}</p>`;
+        contentWrap.appendChild(notice);
+      }
     }
-    if (section.type === "note") {
-      return `
-        <section class="card content-card note-card">
-          <h2>${localized(section.title)}</h2>
-          <p>${localized(section.body)}</p>
-        </section>
-      `;
-    }
-    if (section.type === "updates") {
-      return `
-        <section class="card content-card">
-          <h2>${localized(section.title)}</h2>
-          <div class="updates-list">${(section.items[currentLang] || section.items.en).map(i => `<div class="update-item">${i}</div>`).join("")}</div>
-        </section>
-      `;
-    }
-    if (section.type === "table") {
-      return `
-        <section class="card content-card">
-          <h2>${localized(section.title)}</h2>
-          <div class="info-table">
-            ${section.rows.map(row => `<div class="info-row"><span>${localized(row.label)}</span><strong>${localized(row.value)}</strong></div>`).join("")}
-          </div>
-        </section>
-      `;
-    }
-    if (section.type === "contact") {
-      return `
-        <section class="card content-card">
-          <h2>${t("navContact")}</h2>
-          <div class="contact-list">
-            ${section.entries.map(entry => `<div class="contact-item"><span>${localized(entry.label)}</span><strong>${entry.value}</strong></div>`).join("")}
-          </div>
-        </section>
-      `;
-    }
-    return "";
+
+    langButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
   }
 
-  function buildPage() {
-    if (pageId === "home") return;
-    const page = SITE.pages[pageId];
-    if (!page) return;
+  langButtons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+  if(mobileMenuBtn){ mobileMenuBtn.addEventListener('click', () => sidebar.classList.toggle('open')); }
 
-    document.querySelectorAll("[data-page-title]").forEach((el, index) => {
-      el.textContent = index === 0 ? t("subpageEyebrow") : localized(page.title);
-    });
-    const lead = document.querySelector("[data-page-lead]");
-    if (lead) lead.textContent = localized(page.lead);
-
-    const content = document.getElementById("page-content");
-    if (content) content.innerHTML = page.sections.map(renderSection).join("");
-    document.title = `${localized(page.title)} | ${SITE.settings.siteName}`;
-  }
-
-  function bindUi() {
-    document.querySelectorAll(".lang-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        currentLang = btn.dataset.lang;
-        localStorage.setItem("thailandProgramLang", currentLang);
-        refresh();
-      });
-    });
-
-    const menuToggle = document.getElementById("menuToggle");
-    const navWrap = document.getElementById("navWrap");
-    if (menuToggle && navWrap) {
-      menuToggle.addEventListener("click", () => navWrap.classList.toggle("open"));
-    }
-  }
-
-  function refresh() {
-    buildHeader();
-    buildFooter();
-    applyTranslations();
-    buildHomeCards();
-    buildPage();
-    bindUi();
-  }
-
-  refresh();
+  render(getLang());
 })();

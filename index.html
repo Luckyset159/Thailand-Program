@@ -4,92 +4,62 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Thailand Program 2026</title>
-  <meta name="description" content="Official information website for the Master's Satsang Program in Bangkok, Thailand, April 2026." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-page="home">
-  <div id="site-header"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo"><img src="assets/logo-placeholder.svg" alt="Logo placeholder"></div>
+        <div class="brand-text">
+          <div class="eyebrow" id="brandEyebrow"></div>
+          <h1 class="site-title" id="siteTitle"></h1>
+          <div class="site-sub" id="siteSubtitle"></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn mobile-menu-btn" id="mobileMenuBtn">Menu</button>
+        <button class="lang-btn active" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="th">ไทย</button>
+      </div>
+    </div>
+  </header>
 
-  <main class="site-shell">
-    <section class="hero">
-      <div class="container hero-wrap">
-        <div class="hero-grid">
-          <div class="hero-main">
-            <p class="eyebrow" data-i18n="heroEyebrow"></p>
-            <h1 data-i18n="heroTitle"></h1>
-            <p class="lead" data-i18n="heroIntro"></p>
-            <div class="hero-meta">
-              <div class="meta-block">
-                <span class="meta-label" data-i18n="dateLabel"></span>
-                <strong data-i18n="programDate"></strong>
-              </div>
-              <div class="meta-block">
-                <span class="meta-label" data-i18n="timeLabel"></span>
-                <strong data-i18n="programTime"></strong>
-              </div>
-              <div class="meta-block">
-                <span class="meta-label" data-i18n="venueLabel"></span>
-                <strong data-i18n="venueName"></strong>
-              </div>
-            </div>
-            <div class="hero-actions">
-              <a class="btn primary" href="satsang-program.html" data-i18n="viewProgram"></a>
-              <a class="btn secondary" href="important-updates.html" data-i18n="importantUpdates"></a>
-            </div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <h2 class="sidebar-title" id="sidebarTitle"></h2>
+        <p class="sidebar-sub" id="sidebarSub"></p>
+      </div>
+      <nav class="menu" id="menu"></nav>
+    </aside>
+
+    <main class="main">
+            <section class="hero">
+        <div class="hero-inner">
+          <div>
+            <h1 id="heroTitle"></h1>
+            <p id="heroText"></p>
+            <div class="meta-grid" id="heroMeta"></div>
           </div>
-
-          <aside class="hero-side">
-            <div class="side-section">
-              <span class="small-label" data-i18n="officialWebsite"></span>
-              <h2 data-i18n="quickInfo"></h2>
-              <div class="card content-card" style="padding:22px;">
-                <ul class="side-list">
-                  <li><strong data-i18n="gatesOpen"></strong>: <span data-i18n="gatesOpenValue"></span></li>
-                  <li><strong data-i18n="seatedBy"></strong>: <span data-i18n="seatedByValue"></span></li>
-                  <li><strong data-i18n="languageSupport"></strong>: <span data-i18n="languageSupportValue"></span></li>
-                  <li><strong data-i18n="parkingSummary"></strong>: <span data-i18n="parkingSummaryValue"></span></li>
-                </ul>
-              </div>
-            </div>
-            <div class="side-section card content-card" style="padding:22px; margin-top:16px;">
-              <span class="small-label">thailandprogram.org</span>
-              <p class="muted" data-i18n="homePanelNote"></p>
-            </div>
-          </aside>
+          <div class="seal" id="sealText"></div>
         </div>
-      </div>
-    </section>
+      </section>
+      <section class="page">
+        <h2 id="pageTitle"></h2>
+        <p class="page-intro" id="pageIntro"></p>
+        <div id="pageContent"></div>
+      </section>
+    </main>
+  </div>
 
-    <section class="section">
-      <div class="container grid-2">
-        <article class="card content-card">
-          <h2 data-i18n="welcomeHeading"></h2>
-          <p data-i18n="welcomeBody"></p>
-          <p data-i18n="welcomeBody2"></p>
-        </article>
-        <article class="card content-card accent-card">
-          <h2 data-i18n="invitedAreaHeading"></h2>
-          <p data-i18n="invitedAreaBody"></p>
-          <p class="muted" data-i18n="invitedAreaNote"></p>
-        </article>
-      </div>
-    </section>
-
-    <section class="soft-bg">
-      <div class="container">
-        <div class="section-head">
-          <h2 data-i18n="exploreSite"></h2>
-          <p data-i18n="exploreSiteText"></p>
-        </div>
-        <div class="cards-grid" id="home-cards"></div>
-      </div>
-    </section>
-  </main>
-
-  <div id="site-footer"></div>
+  <footer class="footer">
+    <div class="footer-card">
+      <strong id="footerTitle"></strong>
+      <p id="footerLine1"></p>
+      <p id="footerLine2"></p>
+    </div>
+  </footer>
 
   <script src="content.js"></script>
   <script src="app.js"></script>
